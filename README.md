@@ -1,6 +1,6 @@
 # YaraTechJavaTest
 
-A first Android project in Java: one screen with an empty text view and a button, laid out with `ConstraintLayout`. The button has no action yet.
+A first Android project in Java: the layout of a login page, with fields for the user name and password and two buttons (go and cancel). It only practises layout: the buttons have no action yet.
 
 - Screen: `app/src/main/java/com/example/amirreza/myapp/MainActivity.java`
 - Layout: `app/src/main/res/layout/activity_main.xml`
